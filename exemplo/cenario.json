@@ -1,0 +1,36 @@
+{
+  "scenarios": [
+    {
+      "name": "Baseline 1990s",
+      "area_m2": 2400,
+      "insulation": 2,
+      "shading": 10,
+      "occupancy": 180,
+      "climate_c": 27
+    },
+    {
+      "name": "Insulation retrofit",
+      "area_m2": 2400,
+      "insulation": 8,
+      "shading": 10,
+      "occupancy": 180,
+      "climate_c": 27
+    },
+    {
+      "name": "Shading + insulation",
+      "area_m2": 2400,
+      "insulation": 8,
+      "shading": 70,
+      "occupancy": 180,
+      "climate_c": 27
+    },
+    {
+      "name": "Dense office, mild climate",
+      "area_m2": 1200,
+      "insulation": 6,
+      "shading": 40,
+      "occupancy": 300,
+      "climate_c": 22
+    }
+  ]
+}
