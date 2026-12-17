@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="760" height="400" fill="#100d1c"/>
+<text x="36" y="44" fill="#f3f0ff" font-family="sans-serif" font-size="24" font-weight="bold">ARA 1084 — estimated energy (kWh/m²·year)</text>
+<text x="36" y="106" fill="#ddd6fe" font-family="sans-serif" font-size="16">Shading + insulation</text>
+<rect x="270" y="84" width="430" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="270" y="84" width="206.5" height="30" rx="15" fill="#8b7bff"/>
+<text x="706" y="106" fill="#f3f0ff" font-family="sans-serif" font-size="16" font-weight="bold">65</text>
+<text x="36" y="180" fill="#ddd6fe" font-family="sans-serif" font-size="16">Dense office, mild climate</text>
+<rect x="270" y="158" width="430" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="270" y="158" width="220.5" height="30" rx="15" fill="#a78bfa"/>
+<text x="706" y="180" fill="#f3f0ff" font-family="sans-serif" font-size="16" font-weight="bold">69</text>
+<text x="36" y="254" fill="#ddd6fe" font-family="sans-serif" font-size="16">Insulation retrofit</text>
+<rect x="270" y="232" width="430" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="270" y="232" width="249.7" height="30" rx="15" fill="#c4b5fd"/>
+<text x="706" y="254" fill="#f3f0ff" font-family="sans-serif" font-size="16" font-weight="bold">78</text>
+<text x="36" y="328" fill="#ddd6fe" font-family="sans-serif" font-size="16">Baseline 1990s</text>
+<rect x="270" y="306" width="430" height="30" rx="15" fill="#ffffff" opacity="0.12"/>
+<rect x="270" y="306" width="337.0" height="30" rx="15" fill="#7dd3fc"/>
+<text x="706" y="328" fill="#f3f0ff" font-family="sans-serif" font-size="16" font-weight="bold">105</text>
+</svg>
